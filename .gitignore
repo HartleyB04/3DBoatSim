@@ -1,0 +1,13 @@
+#compiled Java
+/bin/
+/bin
+*.class
+
+#IDE files
+.classpath
+.project
+.settings/
+
+# OS junk
+.DS_Store
+
